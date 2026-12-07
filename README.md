@@ -7,7 +7,7 @@ A curated collection of research on visual object counting, including papers, da
 
 > **Collection policy.** For work published in 2022 or earlier, we retain seminal and broadly recognized papers. From 2023 onward, we aim for high recall across major conferences, reputable journals, and verifiable arXiv papers, provided that object counting is a central contribution.
 
-Metadata last verified: **2026-12-02**.
+Metadata last verified: **2026-12-07**.
 
 ## Contents
 
@@ -156,7 +156,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 
 - **[AdaCount]** AdaCount: Training-Free Similarity-Guided Spatial and Feature Adaptation for Zero-Shot Object Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2607.02139)]
 - **[QICA]** Boosting Quantitive and Spatial Awareness for Zero-Shot Object Counting. (**CVPR 2026**) [[Paper](https://arxiv.org/abs/2603.16129)]
-- **[CIA]** Consistent Identity Association for Open-Vocabulary Counting in Videos. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.35140)]
+- **[CIA]** Consistent Identity Association for Open-Vocabulary Counting in Videos. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.35140)] [[Code](https://github.com/Joan947/CIA)]
 - **[Count Anything]** Count Anything. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2605.30846)] [[Code](https://github.com/Mengqi-Lei/count-anything)]
 - **[HieraCount]** Count Anything at Any Granularity. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2605.10887)] [[Code](https://verg-avesta.github.io/KubriCount/)]
 - **[CountGD++]** CountGD++: Generalized Prompting for Open-World Counting. (**CVPR 2026**) [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Amini-Naieni_CountGD_Generalized_Prompting_for_Open-World_Counting_CVPR_2026_paper.html)] [[Code](https://github.com/niki-amini-naieni/CountGDPlusPlus)]
@@ -165,7 +165,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 - **[DreamCount]** DreamCount: Imagine Before You Count. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.39427)]
 - **[DualCount]** DualCount: Structurally Consistent Density and Point Modeling for Zero-Shot Object Counting. (**ECCV 2026**) [[Paper](https://doi.org/10.1007/978-3-032-37335-9_6)]
 - **[HER-Count]** HER-Count: Learning Hyper-Exemplar Representation for Generalized Zero-Shot Object Counting. (**ECCV 2026**) [[Paper](https://doi.org/10.1007/978-3-032-37225-3_15)]
-- **[IDTCount]** IDTCount: Counting Every Instance in Open Vocabulary Video Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.35164)]
+- **[IDTCount]** IDTCount: Counting Every Instance in Open Vocabulary Video Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.35164)] [[Code](https://github.com/Joan947/IDTCount)]
 - **[LGCount (2026)]** LGCount: Layout-Guided Diffusion for Zero-Shot Object Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.33344)]
 - **[MambaCount]** MambaCount: Efficient Text-Guided Open-Vocabulary Object Counting with Spatial Sparse State Space Duality Block. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2606.17650)]
 - **[CountVid]** Open-World Object Counting in Videos. (**AAAI 2026**) [[Paper](https://arxiv.org/abs/2506.15368)] [[Code](https://github.com/niki-amini-naieni/CountVid)]
@@ -360,7 +360,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 - **[WS-COC]** Bootstrapping MLLM for Weakly-Supervised Class-Agnostic Object Counting. (**ICLR 2026**) [[Paper](https://arxiv.org/abs/2602.12774)] [[Code](https://github.com/viscom-tongji/WS-COC)]
 - **[COBICount]** COBICount: Separating Object and Background Responses for Remote Sensing Object Counting Without Training on Target Data. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2609.39366)] [[Code](https://github.com/yixuxi22/COBICount)]
 - **[CoDi]** CoDi – an exemplar-conditioned diffusion model for low-shot counting. (**IEEE TIP 2026**) [[Paper](https://arxiv.org/abs/2512.20153)] [[Code](https://github.com/gsustar/CoDi)]
-- **[CIA]** Consistent Identity Association for Open-Vocabulary Counting in Videos. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.35140)]
+- **[CIA]** Consistent Identity Association for Open-Vocabulary Counting in Videos. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.35140)] [[Code](https://github.com/Joan947/CIA)]
 - **[Count Anything]** Count Anything. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2605.30846)] [[Code](https://github.com/Mengqi-Lei/count-anything)]
 - **[HieraCount]** Count Anything at Any Granularity. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2605.10887)] [[Code](https://verg-avesta.github.io/KubriCount/)]
 - **[CountGD++]** CountGD++: Generalized Prompting for Open-World Counting. (**CVPR 2026**) [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Amini-Naieni_CountGD_Generalized_Prompting_for_Open-World_Counting_CVPR_2026_paper.html)] [[Code](https://github.com/niki-amini-naieni/CountGDPlusPlus)]
@@ -371,7 +371,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 - **[DualCount]** DualCount: Structurally Consistent Density and Point Modeling for Zero-Shot Object Counting. (**ECCV 2026**) [[Paper](https://doi.org/10.1007/978-3-032-37335-9_6)]
 - **[GeCo2]** Generalized-Scale Object Counting with Gradual Query Aggregation. (**AAAI 2026**) [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/37780)] [[Code](https://github.com/jerpelhan/GECO2/)]
 - **[HER-Count]** HER-Count: Learning Hyper-Exemplar Representation for Generalized Zero-Shot Object Counting. (**ECCV 2026**) [[Paper](https://doi.org/10.1007/978-3-032-37225-3_15)]
-- **[IDTCount]** IDTCount: Counting Every Instance in Open Vocabulary Video Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.35164)]
+- **[IDTCount]** IDTCount: Counting Every Instance in Open Vocabulary Video Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.35164)] [[Code](https://github.com/Joan947/IDTCount)]
 - **[LGCount (2026)]** LGCount: Layout-Guided Diffusion for Zero-Shot Object Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.33344)]
 - **[S2ICount]** Listen and Count: Expanding the Frontier of Zero-shot Object Counting to Sound-centric Counting. (**IJCAI 2026**) [[Paper](https://www.ijcai.org/proceedings/2026/194)]
 - **[MambaCount]** MambaCount: Efficient Text-Guided Open-Vocabulary Object Counting with Spatial Sparse State Space Duality Block. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2606.17650)]
@@ -458,7 +458,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 
 ### Class-specific Counting
 
-*94 papers.*
+*95 papers.*
 
 #### 2027
 
@@ -484,6 +484,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 - **[Tripathi et al.]** Counting of rice panicles using drone mounted RGB sensor and deep learning approaches. (**Journal of Crop Science and Biotechnology 2026**) [[Paper](https://doi.org/10.1007/s12892-026-00377-9)]
 - **[CountDrawBench / Code-Verified RL]** Counting Symbols on Technical Drawings: A Benchmark and Verified Rewards for MLLMs. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.29309)]
 - **[TreeMatch]** Counting Trees from Satellite Imagery with Noisy Supervision. (**ECCV 2026**) [[Paper](https://doi.org/10.1007/978-3-032-37432-5_17)] [[Code](https://github.com/dgominski/treematch)]
+- **[CPMS-Net]** CPMS-Net: A lightweight cooperative perception multi-scale network for crowd counting. (**Journal of King Saud University Computer and Information Sciences 2026**) [[Paper](https://doi.org/10.1007/s44443-026-01052-3)]
 - **[CrowdCue]** CrowdCue: Specialist-Cue Conditioning for Vision-Language Crowd Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2609.23012)]
 - **[OMAN++]** Crowded Video Individual Counting Informed by Social Grouping and Spatial-Temporal Displacement Priors. (**IEEE TIP 2026**) [[Paper](https://doi.org/10.1109/TIP.2026.3737046)] [[Code](https://github.com/tiny-smart/OMAN/tree/main/OMAN%2B%2B)]
 - **[CrowdH-Edit]** CrowdH-Edit: Reference-Guided Instruction-Based Synthetic Hajj Crowd Image Generation for Crowd Counting. (**Electronics 2026**) [[Paper](https://doi.org/10.3390/electronics15235620)]
@@ -608,14 +609,14 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 - **[Shu et al.]** Adapting Lightweight Image-Based Counting Models for Video Crowd Counting. (**CVPR 2026**) [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Shu_Adapting_Lightweight_Image-based_Counting_Models_for_Video_Crowd_Counting_CVPR_2026_paper.html)]
 - **[Pahlouvary et al.]** Attention-driven crowd counting with adaptive density mapping. (**Signal, Image and Video Processing 2026**) [[Paper](https://doi.org/10.1007/s11760-026-05710-x)]
 - **[CFC26]** CFC26: Building Evaluations for Deployment in Sonar-Based Fish Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2610.22549)] [[Code](https://github.com/madivanhorn/CFC26)]
-- **[CIA]** Consistent Identity Association for Open-Vocabulary Counting in Videos. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.35140)]
+- **[CIA]** Consistent Identity Association for Open-Vocabulary Counting in Videos. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.35140)] [[Code](https://github.com/Joan947/CIA)]
 - **[MaxBoxCount]** Counting Animals in Camera-Traps Image Sequences without Count Labels: Winning Solution to the iWildCam 2021 Challenge. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2609.03233)] [[Code](https://github.com/alcunha/iwildcam2021ufam)]
 - **[CountVideoBench]** CountVideoBench: A Benchmark to Evaluate Prediction Biases on the Object Counting task by Video-Language Models. (**BMVC 2026**) [[Paper](https://bmvc2026.bmva.org/proceedings/papers/paper_00474/)] [[Code](https://github.com/CountVideoBench/CountVideoBench)]
 - **[OMAN++]** Crowded Video Individual Counting Informed by Social Grouping and Spatial-Temporal Displacement Priors. (**IEEE TIP 2026**) [[Paper](https://doi.org/10.1109/TIP.2026.3737046)] [[Code](https://github.com/tiny-smart/OMAN/tree/main/OMAN%2B%2B)]
 - **[DAANet]** Density-Assisted Adaptive Alignment Network for Video Individual Counting. (**ACM TIST 2026**) [[Paper](https://doi.org/10.1145/3856806)] [[Code](https://github.com/LeoHuang0511/DAANet)]
 - **[DG-Det]** Depth-Guided Video Object Counting in Crowded Scenes. (**ACM MM 2026**) [[Paper](https://doi.org/10.1145/3767308.3835482)] [[Code](https://github.com/streamer-AP/DG-Net)]
 - **[EC-Bench]** EC-Bench: Enumeration and Counting Benchmark for Ultra-Long Videos. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2603.29943)]
-- **[IDTCount]** IDTCount: Counting Every Instance in Open Vocabulary Video Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.35164)]
+- **[IDTCount]** IDTCount: Counting Every Instance in Open Vocabulary Video Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.35164)] [[Code](https://github.com/Joan947/IDTCount)]
 - **[KBTrack]** KBTrack: cloud-enabled temporal identity inference for accurate counting in ornamental plant inventory management. (**Computers and Electronics in Agriculture 2026**) [[Paper](https://doi.org/10.1016/j.compag.2026.112307)]
 - **[CountVid]** Open-World Object Counting in Videos. (**AAAI 2026**) [[Paper](https://arxiv.org/abs/2506.15368)] [[Code](https://github.com/niki-amini-naieni/CountVid)]
 - **[PuTR-CouT]** PuTR-CouT: Counting-by-Tracking in Camera-Trap Image Sequences. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2609.05038)]
