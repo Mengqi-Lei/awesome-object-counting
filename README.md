@@ -7,7 +7,7 @@ A curated collection of research on visual object counting, including papers, da
 
 > **Collection policy.** For work published in 2022 or earlier, we retain seminal and broadly recognized papers. From 2023 onward, we aim for high recall across major conferences, reputable journals, and verifiable arXiv papers, provided that object counting is a central contribution.
 
-Metadata last verified: **2026-12-07**.
+Metadata last verified: **2026-12-14**.
 
 ## Contents
 
@@ -146,7 +146,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 
 ### Open-vocabulary Counting
 
-*45 papers.*
+*46 papers.*
 
 #### 2027
 
@@ -155,6 +155,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 #### 2026
 
 - **[AdaCount]** AdaCount: Training-Free Similarity-Guided Spatial and Feature Adaptation for Zero-Shot Object Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2607.02139)]
+- **[Counting Agent]** Agentic Text-Guided Object Counting and Detection. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2612.13047)]
 - **[QICA]** Boosting Quantitive and Spatial Awareness for Zero-Shot Object Counting. (**CVPR 2026**) [[Paper](https://arxiv.org/abs/2603.16129)]
 - **[CIA]** Consistent Identity Association for Open-Vocabulary Counting in Videos. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.35140)] [[Code](https://github.com/Joan947/CIA)]
 - **[Count Anything]** Count Anything. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2605.30846)] [[Code](https://github.com/Mengqi-Lei/count-anything)]
@@ -224,6 +225,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 - **[HieraCount]** Count Anything at Any Granularity. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2605.10887)] [[Code](https://verg-avesta.github.io/KubriCount/)]
 - **[CountGD++]** CountGD++: Generalized Prompting for Open-World Counting. (**CVPR 2026**) [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Amini-Naieni_CountGD_Generalized_Prompting_for_Open-World_Counting_CVPR_2026_paper.html)] [[Code](https://github.com/niki-amini-naieni/CountGDPlusPlus)]
 - **[GICount / BunchCount]** Counting Beyond Instances: A Benchmark for Group-Individual Object Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2609.04716)]
+- **[CACAL]** Counting with Ease: Class-Agnostic Counting via One-Shot Detection across Diverse Domains. (**Neural Networks 2026**) [[Paper](https://www.sciencedirect.com/science/article/pii/S0893608025008421)] [[Code](https://github.com/imMid-Star/CACAL)]
 - **[CountingDINO]** CountingDINO: A Training-Free Pipeline for Class-Agnostic Counting using Unsupervised Backbones. (**WACV 2026**) [[Paper](https://openaccess.thecvf.com/content/WACV2026/html/Pacini_CountingDINO_A_Training-free_Pipeline_for_Class-Agnostic_Counting_using_Unsupervised_Backbones_WACV_2026_paper.html)]
 - **[GeCo2]** Generalized-Scale Object Counting with Gradual Query Aggregation. (**AAAI 2026**) [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/37780)] [[Code](https://github.com/jerpelhan/GECO2/)]
 - **[CountVid]** Open-World Object Counting in Videos. (**AAAI 2026**) [[Paper](https://arxiv.org/abs/2506.15368)] [[Code](https://github.com/niki-amini-naieni/CountVid)]
@@ -235,7 +237,6 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 - **[TFCAC]** A Simple-but-Effective Baseline for Training-Free Class-Agnostic Counting. (**WACV 2025**) [[Paper](https://openaccess.thecvf.com/content/WACV2025/html/Lin_A_Simple-but-Effective_Baseline_for_Training-Free_Class-Agnostic_Counting_WACV_2025_paper.html)]
 - **[PairTally]** Can Current AI Models Count What We Mean, Not What They See? A Benchmark and Systematic Evaluation. (**arXiv 2025**) [[Paper](https://arxiv.org/abs/2509.13939)]
 - **[CountOCC]** Counting Through Occlusion: Framework for Open World Amodal Counting. (**arXiv 2025**) [[Paper](https://arxiv.org/abs/2511.12702)]
-- **[CACAL]** Counting with Ease: Class-Agnostic Counting via One-Shot Detection across Diverse Domains. (**Neural Networks 2025**) [[Paper](https://www.sciencedirect.com/science/article/pii/S0893608025008421)] [[Code](https://github.com/imMid-Star/CACAL)]
 - **[SAViT]** Few-Shot Counting with Multi-Scale Vision Transformers and Attention Mechanisms. (**International Journal of Pattern Recognition and Artificial Intelligence 2025**) [[Paper](https://doi.org/10.1142/S0218001425560014)]
 - **[FocalCount]** FocalCount: Towards Class-Count Imbalance in Class-Agnostic Counting. (**arXiv 2025**) [[Paper](https://arxiv.org/abs/2502.10677)]
 - **[PLS-Count]** Learning to Count from Pseudo-Labeled Segmentation. (**WACV 2025**) [[Paper](https://openaccess.thecvf.com/content/WACV2025/papers/Xu_Learning_to_Count_from_Pseudo-Labeled_Segmentation_WACV_2025_paper.pdf)]
@@ -284,7 +285,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 
 ### MLLM-based Counting
 
-*39 papers.*
+*41 papers.*
 
 #### 2027
 
@@ -293,6 +294,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 
 #### 2026
 
+- **[Counting Agent]** Agentic Text-Guided Object Counting and Detection. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2612.13047)]
 - **[WS-COC]** Bootstrapping MLLM for Weakly-Supervised Class-Agnostic Object Counting. (**ICLR 2026**) [[Paper](https://arxiv.org/abs/2602.12774)] [[Code](https://github.com/viscom-tongji/WS-COC)]
 - **[CountGD++]** CountGD++: Generalized Prompting for Open-World Counting. (**CVPR 2026**) [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Amini-Naieni_CountGD_Generalized_Prompting_for_Open-World_Counting_CVPR_2026_paper.html)] [[Code](https://github.com/niki-amini-naieni/CountGDPlusPlus)]
 - **[CountDrawBench / Code-Verified RL]** Counting Symbols on Technical Drawings: A Benchmark and Verified Rewards for MLLMs. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.29309)]
@@ -307,6 +309,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 - **[HoloCount]** HoloCount: A Holistic Visual Counting Benchmark for MLLMs. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2607.06420)] [[Code](https://github.com/MM-MVR/HoloCount)]
 - **[Che et al.]** Learning from Primitive: Probing Visual Reasoning of LVLMs via Counting. (**ECCV 2026**) [[Paper](https://doi.org/10.1007/978-3-032-37023-5_37)]
 - **[LGCount (2026)]** LGCount: Layout-Guided Diffusion for Zero-Shot Object Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.33344)]
+- **[CSVE]** Mitigating Numerical Hallucinations in LVLMs via Counting-Sensitive Visual Enhancement. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2612.16722)]
 - **[Nereus]** Nereus: A Large-Scale Underwater Dataset for Fine-Grained Attribute Understanding and Grounded Counting Perception. (**NeurIPS (Evaluations and Datasets) 2026**) [[Paper](https://arxiv.org/abs/2610.41705)] [[Code](https://github.com/BRL-SYSU/Nereus)]
 - **[PhysCount]** PhysCount: Do MLLMs Count Visual Appearances or Physical Entities? (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2610.40530)] [[Code](https://huggingface.co/datasets/lulidong/PhysCount/tree/main/evaluation)]
 - **[SVCBench]** SVCBench: A Streaming Video Counting Benchmark for Spatial-Temporal State Maintenance. (**ECCV 2026**) [[Paper](https://arxiv.org/abs/2603.12703)] [[Code](https://buaa-colalab.github.io/SVCBench/)]
@@ -342,7 +345,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 
 ### Class-agnostic Counting
 
-*88 papers.*
+*89 papers.*
 
 #### 2027
 
@@ -354,6 +357,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 #### 2026
 
 - **[AdaCount]** AdaCount: Training-Free Similarity-Guided Spatial and Feature Adaptation for Zero-Shot Object Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2607.02139)]
+- **[Counting Agent]** Agentic Text-Guided Object Counting and Detection. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2612.13047)]
 - **[AgriCountDINO]** AgriCountDINO: Parameter-Efficient Exemplar-Guided Counting and Localization in Agriculture. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2609.29460)]
 - **[3DC (journal)]** Automated Counting of Stacked Objects in Industrial Inspection. (**Machine Vision and Applications 2026**) [[Paper](https://doi.org/10.1007/s00138-026-01904-y)] [[Code](https://github.com/CorentinDumery/3d-counting)]
 - **[QICA]** Boosting Quantitive and Spatial Awareness for Zero-Shot Object Counting. (**CVPR 2026**) [[Paper](https://arxiv.org/abs/2603.16129)]
@@ -365,6 +369,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 - **[HieraCount]** Count Anything at Any Granularity. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2605.10887)] [[Code](https://verg-avesta.github.io/KubriCount/)]
 - **[CountGD++]** CountGD++: Generalized Prompting for Open-World Counting. (**CVPR 2026**) [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Amini-Naieni_CountGD_Generalized_Prompting_for_Open-World_Counting_CVPR_2026_paper.html)] [[Code](https://github.com/niki-amini-naieni/CountGDPlusPlus)]
 - **[GICount / BunchCount]** Counting Beyond Instances: A Benchmark for Group-Individual Object Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2609.04716)]
+- **[CACAL]** Counting with Ease: Class-Agnostic Counting via One-Shot Detection across Diverse Domains. (**Neural Networks 2026**) [[Paper](https://www.sciencedirect.com/science/article/pii/S0893608025008421)] [[Code](https://github.com/imMid-Star/CACAL)]
 - **[CountingDINO]** CountingDINO: A Training-Free Pipeline for Class-Agnostic Counting using Unsupervised Backbones. (**WACV 2026**) [[Paper](https://openaccess.thecvf.com/content/WACV2026/html/Pacini_CountingDINO_A_Training-free_Pipeline_for_Class-Agnostic_Counting_using_Unsupervised_Backbones_WACV_2026_paper.html)]
 - **[PrACo++]** Does It Really Count? Assessing Semantic Grounding in Text-Guided Class-Agnostic Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2605.02752)]
 - **[DreamCount]** DreamCount: Imagine Before You Count. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.39427)]
@@ -392,7 +397,6 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 - **[TFCAC]** A Simple-but-Effective Baseline for Training-Free Class-Agnostic Counting. (**WACV 2025**) [[Paper](https://openaccess.thecvf.com/content/WACV2025/html/Lin_A_Simple-but-Effective_Baseline_for_Training-Free_Class-Agnostic_Counting_WACV_2025_paper.html)]
 - **[PairTally]** Can Current AI Models Count What We Mean, Not What They See? A Benchmark and Systematic Evaluation. (**arXiv 2025**) [[Paper](https://arxiv.org/abs/2509.13939)]
 - **[CountOCC]** Counting Through Occlusion: Framework for Open World Amodal Counting. (**arXiv 2025**) [[Paper](https://arxiv.org/abs/2511.12702)]
-- **[CACAL]** Counting with Ease: Class-Agnostic Counting via One-Shot Detection across Diverse Domains. (**Neural Networks 2025**) [[Paper](https://www.sciencedirect.com/science/article/pii/S0893608025008421)] [[Code](https://github.com/imMid-Star/CACAL)]
 - **[CountSE]** CountSE: Soft Exemplar Open-Set Object Counting. (**ICCV 2025**) [[Paper](https://openaccess.thecvf.com/content/ICCV2025/html/Liu_CountSE_Soft_Exemplar_Open-set_Object_Counting_ICCV_2025_paper.html)] [[Code](https://github.com/pppppz22/CountSE)]
 - **[CountZES]** CountZES: Counting via Zero-Shot Exemplar Selection. (**arXiv 2025**) [[Paper](https://arxiv.org/abs/2512.16415)]
 - **[LGCount]** Enhancing Zero-Shot Object Counting via Text-Guided Local Ranking and Number-Evoked Global Attention. (**ICCV 2025**) [[Paper](https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_Enhancing_Zero-shot_Object_Counting_via_Text-guided_Local_Ranking_and_Number-evoked_ICCV_2025_paper.html)] [[Code](https://github.com/zaqai/LGCount)]
@@ -815,6 +819,7 @@ This is the official static **CLOC-v1.1 corrected-test** snapshot. It must not b
 - [Industrial Object Counting from Traditional Machine Vision to Open-World Foundation Models: A Systematic Review](https://doi.org/10.3390/s26144494) — Wei Wang; Shengjie Zhang; Jin He; Lanhui Liu; Wu Du; Le Zhang, 2026.
 - [Object Counting Across Modalities: Taxonomies, Benchmarks, Applications, and Open Challenges](https://arxiv.org/abs/2608.23845) — Owusu and Sheshappanavar, 2026.
 - [Plant counting: origins, development, and future paths](https://doi.org/10.1016/j.plaphe.2026.100277) — Hao Lu; Wenjing Zhang; Meng Yang, 2026.
+- [Vision-Based Counting of Wheat and Rice for Precision Agriculture: Task Taxonomy, Crop-Specific Progress, and Cross-Crop Transfer](https://doi.org/10.3390/agronomy16232468) — Zhongchen Ma; Xinyang Zou; Qingzhen Zhu; Boban Miletić; Aichen Wang; Liyuan Zhang, 2026.
 - [Deep Learning in Crowd Counting: A Survey](https://doi.org/10.1049/cit2.12241) — Sindagi et al., 2024.
 - [Revisiting Crowd Counting: State-of-the-art, Trends, and Future Perspectives](https://arxiv.org/abs/2209.07271) — Khan et al., 2023.
 - [A Survey on Deep Learning-Based Single Image Crowd Counting: Network Design, Loss Function and Supervisory Signal](https://doi.org/10.1016/j.neucom.2022.08.037) — Fan et al., 2022.
