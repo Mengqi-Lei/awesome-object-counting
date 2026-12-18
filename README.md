@@ -7,7 +7,7 @@ A curated collection of research on visual object counting, including papers, da
 
 > **Collection policy.** For work published in 2022 or earlier, we retain seminal and broadly recognized papers. From 2023 onward, we aim for high recall across major conferences, reputable journals, and verifiable arXiv papers, provided that object counting is a central contribution.
 
-Metadata last verified: **2026-12-14**.
+Metadata last verified: **2026-12-17**.
 
 ## Contents
 
@@ -167,7 +167,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 - **[DualCount]** DualCount: Structurally Consistent Density and Point Modeling for Zero-Shot Object Counting. (**ECCV 2026**) [[Paper](https://doi.org/10.1007/978-3-032-37335-9_6)]
 - **[HER-Count]** HER-Count: Learning Hyper-Exemplar Representation for Generalized Zero-Shot Object Counting. (**ECCV 2026**) [[Paper](https://doi.org/10.1007/978-3-032-37225-3_15)]
 - **[IDTCount]** IDTCount: Counting Every Instance in Open Vocabulary Video Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.35164)] [[Code](https://github.com/Joan947/IDTCount)]
-- **[LGCount (2026)]** LGCount: Layout-Guided Diffusion for Zero-Shot Object Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.33344)]
+- **[LGCount (2026)]** LGCount: Layout-Guided Diffusion for Zero-Shot Object Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.33344)] [[Code](https://github.com/adrian-dalessandro/LGCount)]
 - **[MambaCount]** MambaCount: Efficient Text-Guided Open-Vocabulary Object Counting with Spatial Sparse State Space Duality Block. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2606.17650)]
 - **[CountVid]** Open-World Object Counting in Videos. (**AAAI 2026**) [[Paper](https://arxiv.org/abs/2506.15368)] [[Code](https://github.com/niki-amini-naieni/CountVid)]
 - **[RS-OVC]** RS-OVC: Open-Vocabulary Counting for Remote-Sensing Data. (**ICPR 2026**) [[Paper](https://arxiv.org/abs/2604.08704)] [[Code](https://github.com/tamirshor7/RS-OVC)]
@@ -308,7 +308,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 - **[HER-Count]** HER-Count: Learning Hyper-Exemplar Representation for Generalized Zero-Shot Object Counting. (**ECCV 2026**) [[Paper](https://doi.org/10.1007/978-3-032-37225-3_15)]
 - **[HoloCount]** HoloCount: A Holistic Visual Counting Benchmark for MLLMs. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2607.06420)] [[Code](https://github.com/MM-MVR/HoloCount)]
 - **[Che et al.]** Learning from Primitive: Probing Visual Reasoning of LVLMs via Counting. (**ECCV 2026**) [[Paper](https://doi.org/10.1007/978-3-032-37023-5_37)]
-- **[LGCount (2026)]** LGCount: Layout-Guided Diffusion for Zero-Shot Object Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.33344)]
+- **[LGCount (2026)]** LGCount: Layout-Guided Diffusion for Zero-Shot Object Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.33344)] [[Code](https://github.com/adrian-dalessandro/LGCount)]
 - **[CSVE]** Mitigating Numerical Hallucinations in LVLMs via Counting-Sensitive Visual Enhancement. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2612.16722)]
 - **[Nereus]** Nereus: A Large-Scale Underwater Dataset for Fine-Grained Attribute Understanding and Grounded Counting Perception. (**NeurIPS (Evaluations and Datasets) 2026**) [[Paper](https://arxiv.org/abs/2610.41705)] [[Code](https://github.com/BRL-SYSU/Nereus)]
 - **[PhysCount]** PhysCount: Do MLLMs Count Visual Appearances or Physical Entities? (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2610.40530)] [[Code](https://huggingface.co/datasets/lulidong/PhysCount/tree/main/evaluation)]
@@ -377,7 +377,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 - **[GeCo2]** Generalized-Scale Object Counting with Gradual Query Aggregation. (**AAAI 2026**) [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/37780)] [[Code](https://github.com/jerpelhan/GECO2/)]
 - **[HER-Count]** HER-Count: Learning Hyper-Exemplar Representation for Generalized Zero-Shot Object Counting. (**ECCV 2026**) [[Paper](https://doi.org/10.1007/978-3-032-37225-3_15)]
 - **[IDTCount]** IDTCount: Counting Every Instance in Open Vocabulary Video Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.35164)] [[Code](https://github.com/Joan947/IDTCount)]
-- **[LGCount (2026)]** LGCount: Layout-Guided Diffusion for Zero-Shot Object Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.33344)]
+- **[LGCount (2026)]** LGCount: Layout-Guided Diffusion for Zero-Shot Object Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.33344)] [[Code](https://github.com/adrian-dalessandro/LGCount)]
 - **[S2ICount]** Listen and Count: Expanding the Frontier of Zero-shot Object Counting to Sound-centric Counting. (**IJCAI 2026**) [[Paper](https://www.ijcai.org/proceedings/2026/194)]
 - **[MambaCount]** MambaCount: Efficient Text-Guided Open-Vocabulary Object Counting with Spatial Sparse State Space Duality Block. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2606.17650)]
 - **[OCCAM]** OCCAM: Class-Agnostic, Training-Free, Prior-Free and Multi-Class Object Counting. (**BMVC 2026**) [[Paper](https://bmvc2026.bmva.org/proceedings/papers/paper_01632/)] [[Code](https://mikespanak.github.io/OCCAM_counter/)]
