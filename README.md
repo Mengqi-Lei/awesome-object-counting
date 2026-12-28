@@ -7,7 +7,7 @@ A curated collection of research on visual object counting, including papers, da
 
 > **Collection policy.** For work published in 2022 or earlier, we retain seminal and broadly recognized papers. From 2023 onward, we aim for high recall across major conferences, reputable journals, and verifiable arXiv papers, provided that object counting is a central contribution.
 
-Metadata last verified: **2026-12-21**.
+Metadata last verified: **2026-12-28**.
 
 ## Contents
 
@@ -61,12 +61,12 @@ The taxonomy is intentionally multi-label: a paper can appear in more than one s
 
 ## Datasets and Benchmarks
 
-The catalog currently contains **71** datasets and benchmarks: **59 verified** entries and **12 candidates** whose metadata is still being completed. See [data/datasets.csv](data/datasets.csv) for task, modality, scale, annotations, access, license, status, and source fields.
+The catalog currently contains **72** datasets and benchmarks: **60 verified** entries and **12 candidates** whose metadata is still being completed. See [data/datasets.csv](data/datasets.csv) for task, modality, scale, annotations, access, license, status, and source fields.
 
 Candidate rows are deliberately marked below and should not be treated as fully verified releases.
 
 <details>
-<summary><b>Full dataset catalog (71 entries)</b></summary>
+<summary><b>Full dataset catalog (72 entries)</b></summary>
 
 | Year | Dataset | Domain | Scale | Annotations | Links | Status |
 |---:|---|---|---|---|---|---|
@@ -79,6 +79,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 | 2026 | **GROC** | remote sensing | about 14,000 images;about 1.2M point annotations | points;geospatial metadata;aligned auxiliary modalities | [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_See_What_We_Cannot_See_A_Geo-guided_Reasoning_Benchmark_for_CVPR_2026_paper.html)] | Verified |
 | 2026 | **HoloCount** | general scene | 2,480 QA pairs | questions;integer answers;20 task labels;difficulty/robustness categories | [[Paper](https://arxiv.org/abs/2607.06420)] [[Project](https://mm-mvr.github.io/HoloCount/)] [[Download](https://github.com/MM-MVR/HoloCount)] | Verified |
 | 2026 | **KubriCount** | general synthetic scene | unknown | instance masks/locations;identity;attribute;type/category/concept granularity;positive and negative prompts | [[Paper](https://arxiv.org/abs/2605.10887)] [[Project](https://verg-avesta.github.io/KubriCount/)] | Candidate |
+| 2026 | **LADS** | Kenai River salmon | 22534 clips;22519 annotated clips;3622 annotated hours;5 sonars over 95 days | crossing points and times;direction;partial time-to-F labels;day-disjoint splits | [[Paper](https://arxiv.org/abs/2612.31672)] [[Project](https://suzanne-stathatos.github.io/LADS/)] [[Download](https://doi.org/10.22002/6882v-g5r61)] | Verified |
 | 2026 | **MixCount** | general;industrial inspection;product sorting | 58,100 scenes;over 4M instances | instance/class masks;boxes;counts;depth;normals;text descriptions;internal/external exemplars | [[Paper](https://arxiv.org/abs/2605.18063)] [[Project](https://corentindumery.github.io/projects/mixcount.html)] [[Download](https://huggingface.co/datasets/CorentinDumery/MixCount)] | Verified |
 | 2026 | **MUCCA** | general real-world scenes | 200 real-world images | multi-category points/counts;text prompts | [[Paper](https://arxiv.org/abs/2605.02752)] | Candidate |
 | 2026 | **Nereus Grounded Counting** | underwater fish;IOCfish5K-derived | 5637 images;5637 point annotation records;canonical split 3945/563/1129 | fish points;regional counts;grounding;QA;split IDs | [[Paper](https://arxiv.org/abs/2610.41705)] [[Project](https://brl-sysu.github.io/Nereus/)] [[Download](https://huggingface.co/datasets/Nereusdata/Nereus/tree/main/grounded_counting)] | Verified |
@@ -148,7 +149,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 
 ### Open-vocabulary Counting
 
-*46 papers.*
+*48 papers.*
 
 #### 2027
 
@@ -172,11 +173,13 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 - **[LGCount (2026)]** LGCount: Layout-Guided Diffusion for Zero-Shot Object Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.33344)] [[Code](https://github.com/adrian-dalessandro/LGCount)]
 - **[MambaCount]** MambaCount: Efficient Text-Guided Open-Vocabulary Object Counting with Spatial Sparse State Space Duality Block. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2606.17650)]
 - **[CountVid]** Open-World Object Counting in Videos. (**AAAI 2026**) [[Paper](https://arxiv.org/abs/2506.15368)] [[Code](https://github.com/niki-amini-naieni/CountVid)]
+- **[PiPCount]** PiPCount: Density-Point Feature Coupling for Open-World Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2612.36241)] [[Code](https://github.com/psbetter/PiPCount)]
 - **[RS-OVC]** RS-OVC: Open-Vocabulary Counting for Remote-Sensing Data. (**ICPR 2026**) [[Paper](https://arxiv.org/abs/2604.08704)] [[Code](https://github.com/tamirshor7/RS-OVC)]
 - **[RT-Counter]** RT-Counter: Real-Time Text-Guided Open-Vocabulary Object Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2606.17561)] [[Code](https://github.com/Jason-Mar1/RT-Counter)]
 - **[Dual-TTT]** Test-Time Training for Robust Text-Guided Open-Vocabulary Object Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2606.17601)]
 - **[MixCount]** The MixCount Dataset: Bridging the Data Gap for Open-Vocabulary Object Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2605.18063)] [[Code](https://corentindumery.github.io/projects/mixcount.html)]
 - **[Visual Thinking]** Visual Thinking: Training-Free Active Perception for Counting and Localizing Hard-to-Find Objects. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.31973)]
+- **[Xu et al. (2026)]** Zero-shot Object Counting with Fine-Grained Cross-Modal Enhancement and Multi-Scale Semantic Adaptation. (**Journal of Intelligent & Fuzzy Systems 2026**) [[Paper](https://doi.org/10.1177/18758967261447084)]
 
 #### 2025
 
@@ -213,7 +216,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 
 ### Exemplar-based Counting
 
-*49 papers.*
+*51 papers.*
 
 #### 2027
 
@@ -233,6 +236,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 - **[CountingDINO]** CountingDINO: A Training-Free Pipeline for Class-Agnostic Counting using Unsupervised Backbones. (**WACV 2026**) [[Paper](https://openaccess.thecvf.com/content/WACV2026/html/Pacini_CountingDINO_A_Training-free_Pipeline_for_Class-Agnostic_Counting_using_Unsupervised_Backbones_WACV_2026_paper.html)]
 - **[GeCo2]** Generalized-Scale Object Counting with Gradual Query Aggregation. (**AAAI 2026**) [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/37780)] [[Code](https://github.com/jerpelhan/GECO2/)]
 - **[CountVid]** Open-World Object Counting in Videos. (**AAAI 2026**) [[Paper](https://arxiv.org/abs/2506.15368)] [[Code](https://github.com/niki-amini-naieni/CountVid)]
+- **[PiPCount]** PiPCount: Density-Point Feature Coupling for Open-World Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2612.36241)] [[Code](https://github.com/psbetter/PiPCount)]
 - **[RS-OVC]** RS-OVC: Open-Vocabulary Counting for Remote-Sensing Data. (**ICPR 2026**) [[Paper](https://arxiv.org/abs/2604.08704)] [[Code](https://github.com/tamirshor7/RS-OVC)]
 - **[SeqCount]** SeqCount: A sequence modeling framework for class-agnostic counting. (**Journal of Visual Communication and Image Representation 2026**) [[Paper](https://doi.org/10.1016/j.jvcir.2026.104856)]
 - **[PEPNet]** Towards a novel few-shot object counting paradigm with point-guided exemplar prompt in Industrial Internet of Things. (**Future Generation Computer Systems 2026**) [[Paper](https://doi.org/10.1016/j.future.2025.107946)]
@@ -268,6 +272,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 #### 2023
 
 - **[LOCA]** A Low-Shot Object Counting Network with Iterative Prototype Adaptation. (**ICCV 2023**) [[Paper](https://openaccess.thecvf.com/content/ICCV2023/html/Dukic_A_Low-Shot_Object_Counting_Network_With_Iterative_Prototype_Adaptation_ICCV_2023_paper.html)] [[Code](https://github.com/djukicn/loca)]
+- **[ACECount]** Attention-Assisted Feature Comparison and Feature Enhancement for Class-Agnostic Counting. (**Sensors 2023**) [[Paper](https://doi.org/10.3390/s23229126)]
 - **[ConCoNet]** ConCoNet: Class-Agnostic Counting with Positive and Negative Exemplars. (**Pattern Recognition Letters 2023**) [[Paper](https://doi.org/10.1016/j.patrec.2023.04.018)]
 - **[SAFECount]** Few-Shot Object Counting with Similarity-Aware Feature Enhancement. (**WACV 2023**) [[Paper](https://openaccess.thecvf.com/content/WACV2023/html/You_Few-Shot_Object_Counting_With_Similarity-Aware_Feature_Enhancement_WACV_2023_paper.html)] [[Code](https://github.com/zhiyuanyou/SAFECount)]
 - **[ICACount]** Interactive Class-Agnostic Object Counting. (**ICCV 2023**) [[Paper](https://openaccess.thecvf.com/content/ICCV2023/html/Huang_Interactive_Class-Agnostic_Object_Counting_ICCV_2023_paper.html)] [[Code](https://yifehuang97.github.io/ICACountProjectPage/)]
@@ -301,7 +306,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 
 - **[Counting Agent]** Agentic Text-Guided Object Counting and Detection. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2612.13047)]
 - **[AV-Reasoner]** AV-Reasoner: Improving and Benchmarking Clue-Grounded Audio-Visual Counting for MLLMs. (**CVPR 2026**) [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_AV-Reasoner_Improving_and_Benchmarking_Clue-Grounded_Audio-Visual_Counting_for_MLLMs_CVPR_2026_paper.html)] [[Code](https://github.com/AV-Reasoner/AV-Reasoner)]
-- **[WS-COC]** Bootstrapping MLLM for Weakly-Supervised Class-Agnostic Object Counting. (**ICLR 2026**) [[Paper](https://arxiv.org/abs/2602.12774)] [[Code](https://github.com/viscom-tongji/WS-COC)]
+- **[WS-COC]** Bootstrapping MLLM for Weakly-Supervised Class-Agnostic Object Counting. (**ICLR 2026**) [[Paper](https://proceedings.iclr.cc/paper_files/paper/2026/hash/b9a17133e3943509243b5e197c1c23b2-Abstract-Conference.html)] [[Code](https://github.com/viscom-tongji/WS-COC)]
 - **[CountGD++]** CountGD++: Generalized Prompting for Open-World Counting. (**CVPR 2026**) [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Amini-Naieni_CountGD_Generalized_Prompting_for_Open-World_Counting_CVPR_2026_paper.html)] [[Code](https://github.com/niki-amini-naieni/CountGDPlusPlus)]
 - **[CountDrawBench / Code-Verified RL]** Counting Symbols on Technical Drawings: A Benchmark and Verified Rewards for MLLMs. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.29309)]
 - **[CountVideoBench]** CountVideoBench: A Benchmark to Evaluate Prediction Biases on the Object Counting task by Video-Language Models. (**BMVC 2026**) [[Paper](https://bmvc2026.bmva.org/proceedings/papers/paper_00474/)] [[Code](https://github.com/CountVideoBench/CountVideoBench)]
@@ -351,7 +356,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 
 ### Class-agnostic Counting
 
-*91 papers.*
+*94 papers.*
 
 #### 2027
 
@@ -367,7 +372,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 - **[AgriCountDINO]** AgriCountDINO: Parameter-Efficient Exemplar-Guided Counting and Localization in Agriculture. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2609.29460)]
 - **[3DC (journal)]** Automated Counting of Stacked Objects in Industrial Inspection. (**Machine Vision and Applications 2026**) [[Paper](https://doi.org/10.1007/s00138-026-01904-y)] [[Code](https://github.com/CorentinDumery/3d-counting)]
 - **[QICA]** Boosting Quantitive and Spatial Awareness for Zero-Shot Object Counting. (**CVPR 2026**) [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Boosting_Quantitive_and_Spatial_Awareness_for_Zero-Shot_Object_Counting_CVPR_2026_paper.html)]
-- **[WS-COC]** Bootstrapping MLLM for Weakly-Supervised Class-Agnostic Object Counting. (**ICLR 2026**) [[Paper](https://arxiv.org/abs/2602.12774)] [[Code](https://github.com/viscom-tongji/WS-COC)]
+- **[WS-COC]** Bootstrapping MLLM for Weakly-Supervised Class-Agnostic Object Counting. (**ICLR 2026**) [[Paper](https://proceedings.iclr.cc/paper_files/paper/2026/hash/b9a17133e3943509243b5e197c1c23b2-Abstract-Conference.html)] [[Code](https://github.com/viscom-tongji/WS-COC)]
 - **[COBICount]** COBICount: Separating Object and Background Responses for Remote Sensing Object Counting Without Training on Target Data. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2609.39366)] [[Code](https://github.com/yixuxi22/COBICount)]
 - **[CoDi]** CoDi – an exemplar-conditioned diffusion model for low-shot counting. (**IEEE TIP 2026**) [[Paper](https://arxiv.org/abs/2512.20153)] [[Code](https://github.com/gsustar/CoDi)]
 - **[CIA]** Consistent Identity Association for Open-Vocabulary Counting in Videos. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.35140)] [[Code](https://github.com/Joan947/CIA)]
@@ -389,6 +394,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 - **[MambaCount]** MambaCount: Efficient Text-Guided Open-Vocabulary Object Counting with Spatial Sparse State Space Duality Block. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2606.17650)]
 - **[OCCAM]** OCCAM: Class-Agnostic, Training-Free, Prior-Free and Multi-Class Object Counting. (**BMVC 2026**) [[Paper](https://bmvc2026.bmva.org/proceedings/papers/paper_01632/)] [[Code](https://mikespanak.github.io/OCCAM_counter/)]
 - **[CountVid]** Open-World Object Counting in Videos. (**AAAI 2026**) [[Paper](https://arxiv.org/abs/2506.15368)] [[Code](https://github.com/niki-amini-naieni/CountVid)]
+- **[PiPCount]** PiPCount: Density-Point Feature Coupling for Open-World Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2612.36241)] [[Code](https://github.com/psbetter/PiPCount)]
 - **[TPC-268]** Plant Taxonomy Meets Plant Counting: A Fine-Grained Taxonomic Dataset for Counting Hundreds of Plant Species. (**CVPR 2026**) [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Plant_Taxonomy_Meets_Plant_Counting_A_Fine-Grained_Taxonomic_Dataset_for_CVPR_2026_paper.html)] [[Code](https://github.com/tiny-smart/TPC-268)]
 - **[RS-OVC]** RS-OVC: Open-Vocabulary Counting for Remote-Sensing Data. (**ICPR 2026**) [[Paper](https://arxiv.org/abs/2604.08704)] [[Code](https://github.com/tamirshor7/RS-OVC)]
 - **[RT-Counter]** RT-Counter: Real-Time Text-Guided Open-Vocabulary Object Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2606.17561)] [[Code](https://github.com/Jason-Mar1/RT-Counter)]
@@ -399,6 +405,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 - **[PEPNet]** Towards a novel few-shot object counting paradigm with point-guided exemplar prompt in Industrial Internet of Things. (**Future Generation Computer Systems 2026**) [[Paper](https://doi.org/10.1016/j.future.2025.107946)]
 - **[UniCounting]** UniCounting: Instance-Aware Proposal Consolidation for Image-Query-Free Multi-Category Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2610.08379)]
 - **[Visual Thinking]** Visual Thinking: Training-Free Active Perception for Counting and Localizing Hard-to-Find Objects. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.31973)]
+- **[Xu et al. (2026)]** Zero-shot Object Counting with Fine-Grained Cross-Modal Enhancement and Multi-Scale Semantic Adaptation. (**Journal of Intelligent & Fuzzy Systems 2026**) [[Paper](https://doi.org/10.1177/18758967261447084)]
 
 #### 2025
 
@@ -444,6 +451,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 #### 2023
 
 - **[LOCA]** A Low-Shot Object Counting Network with Iterative Prototype Adaptation. (**ICCV 2023**) [[Paper](https://openaccess.thecvf.com/content/ICCV2023/html/Dukic_A_Low-Shot_Object_Counting_Network_With_Iterative_Prototype_Adaptation_ICCV_2023_paper.html)] [[Code](https://github.com/djukicn/loca)]
+- **[ACECount]** Attention-Assisted Feature Comparison and Feature Enhancement for Class-Agnostic Counting. (**Sensors 2023**) [[Paper](https://doi.org/10.3390/s23229126)]
 - **[CLIP-Count]** CLIP-Count: Towards Text-Guided Zero-Shot Object Counting. (**ACM MM 2023**) [[Paper](https://arxiv.org/abs/2305.07304)] [[Code](https://github.com/songrise/CLIP-Count)]
 - **[ConCoNet]** ConCoNet: Class-Agnostic Counting with Positive and Negative Exemplars. (**Pattern Recognition Letters 2023**) [[Paper](https://doi.org/10.1016/j.patrec.2023.04.018)]
 - **[SAFECount]** Few-Shot Object Counting with Similarity-Aware Feature Enhancement. (**WACV 2023**) [[Paper](https://openaccess.thecvf.com/content/WACV2023/html/You_Few-Shot_Object_Counting_With_Similarity-Aware_Feature_Enhancement_WACV_2023_paper.html)] [[Code](https://github.com/zhiyuanyou/SAFECount)]
@@ -470,7 +478,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 
 ### Class-specific Counting
 
-*102 papers.*
+*106 papers.*
 
 #### 2027
 
@@ -485,6 +493,8 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 #### 2026
 
 - **[PAAP]** A multi-task visual framework: Geometry-guided UAV crowd counting and localization for media practice. (**Displays 2026**) [[Paper](https://doi.org/10.1016/j.displa.2026.103493)]
+- **[Shi]** A Real-Time Counting and Density Estimation Method for Dense Tourist Crowds in Scenic Areas Based on Counterfactual Event Forecasting. (**International Journal of Image and Graphics 2026**) [[Paper](https://doi.org/10.1142/S0219467829500071)]
+- **[Xi et al.]** Accurate Tomato Counting Based on Monocular Depth Estimation and Cross-Frame Identity Association. (**Sensors 2026**) [[Paper](https://doi.org/10.3390/s26248035)]
 - **[ACENet]** ACENet: Contextual graph reasoning for semi-supervised crowd counting. (**Expert Systems with Applications 2026**) [[Paper](https://doi.org/10.1016/j.eswa.2026.132685)]
 - **[Shu et al.]** Adapting Lightweight Image-Based Counting Models for Video Crowd Counting. (**CVPR 2026**) [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Shu_Adapting_Lightweight_Image-based_Counting_Models_for_Video_Crowd_Counting_CVPR_2026_paper.html)]
 - **[SAM3-3DFruit]** Adapting SAM3 for 3D fruit counting with cross-view contrastive learning and Hough voting. (**Computers and Electronics in Agriculture 2026**) [[Paper](https://doi.org/10.1016/j.compag.2026.112325)]
@@ -519,6 +529,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 - **[Hyper-Counter]** Hyper-Counter: Cross-Modal Hypergraph Fusion for RGB-T Crowd Counting. (**IEEE TPAMI 2026**) [[Paper](https://doi.org/10.1109/TPAMI.2026.3751067)] [[Code](https://github.com/Mengqi-Lei/HyperCounter)]
 - **[KBTrack]** KBTrack: cloud-enabled temporal identity inference for accurate counting in ornamental plant inventory management. (**Computers and Electronics in Agriculture 2026**) [[Paper](https://doi.org/10.1016/j.compag.2026.112307)]
 - **[Zhou & Zhang]** Label-Efficient Remote Sensing Object Counting via Cascaded Foundation Models and Global-Local Ranking. (**IEEE GRSL 2026**) [[Paper](https://doi.org/10.1109/LGRS.2026.3726140)]
+- **[LADS]** LADS: A low-SNR Sonar Video Counting Dataset with Weak Inverse-Sampled Labels. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2612.31672)] [[Code](https://github.com/suzanne-stathatos/LADS)]
 - **[SAH-matcher]** Local Spacing-Aware Hungarian Matching for Stable Point-Supervised Crowd Counting. (**ECCV 2026**) [[Paper](https://doi.org/10.1007/978-3-032-37138-6_7)] [[Code](https://github.com/kaijiang77/SAHCC)]
 - **[MCLC-NET]** MCLC-NET: Multimodal Continual Learning for Leaf Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2609.18129)]
 - **[MGLCNet]** MGLCNet: multi-granularity local counting network for dense flock chicken counting. (**Journal of King Saud University Computer and Information Sciences 2026**) [[Paper](https://doi.org/10.1007/s44443-026-01509-5)]
@@ -550,6 +561,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 - **[U3D-M]** Constructing WiFi-Video-Fused Multi-Modal Synthetic Datasets for Crowd Counting. (**ECAI 2025**) [[Paper](https://doi.org/10.3233/FAIA250880)]
 - **[3DC]** Counting Stacked Objects. (**ICCV 2025**) [[Paper](https://openaccess.thecvf.com/content/ICCV2025/html/Dumery_Counting_Stacked_Objects_ICCV_2025_paper.html)] [[Code](https://corentindumery.github.io/projects/stacks.html)]
 - **[ZECC]** Embodied Crowd Counting. (**NeurIPS 2025**) [[Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/6aa3267e3a0f7c2c718036d08d482a51-Abstract-Conference.html)] [[Code](https://github.com/iLearn-Lab/NeurIPS25-Embodied-Crowd-Counting)]
+- **[FCLIP-VC]** Fourier-modulated CLIP for zero-shot vehicle counting. (**Scientific Reports 2025**) [[Paper](https://doi.org/10.1038/s41598-025-04876-7)]
 - **[Free Lunch]** Free Lunch Enhancements for Multi-Modal Crowd Counting. (**CVPR 2025**) [[Paper](https://openaccess.thecvf.com/content/CVPR2025/html/Meng_Free_Lunch_Enhancements_for_Multi-modal_Crowd_Counting_CVPR_2025_paper.html)] [[Code](https://github.com/HenryCilence/Free-Lunch-Multimodal-Counting)]
 - **[LIMM]** Local Information Matters: A Rethink of Crowd Counting. (**ECAI 2025**) [[Paper](https://arxiv.org/abs/2508.16970)]
 - **[P2R]** Point-to-Region Loss for Semi-Supervised Point-Based Crowd Counting. (**CVPR 2025**) [[Paper](https://openaccess.thecvf.com/content/CVPR2025/html/Lin_Point-to-Region_Loss_for_Semi-Supervised_Point-Based_Crowd_Counting_CVPR_2025_paper.html)] [[Code](https://github.com/Elin24/P2RLoss)]
@@ -621,10 +633,11 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 
 ### Video Object Counting
 
-*21 papers.*
+*23 papers.*
 
 #### 2026
 
+- **[Xi et al.]** Accurate Tomato Counting Based on Monocular Depth Estimation and Cross-Frame Identity Association. (**Sensors 2026**) [[Paper](https://doi.org/10.3390/s26248035)]
 - **[Shu et al.]** Adapting Lightweight Image-Based Counting Models for Video Crowd Counting. (**CVPR 2026**) [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Shu_Adapting_Lightweight_Image-based_Counting_Models_for_Video_Crowd_Counting_CVPR_2026_paper.html)]
 - **[Pahlouvary et al.]** Attention-driven crowd counting with adaptive density mapping. (**Signal, Image and Video Processing 2026**) [[Paper](https://doi.org/10.1007/s11760-026-05710-x)]
 - **[AV-Reasoner]** AV-Reasoner: Improving and Benchmarking Clue-Grounded Audio-Visual Counting for MLLMs. (**CVPR 2026**) [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_AV-Reasoner_Improving_and_Benchmarking_Clue-Grounded_Audio-Visual_Counting_for_MLLMs_CVPR_2026_paper.html)] [[Code](https://github.com/AV-Reasoner/AV-Reasoner)]
@@ -638,6 +651,7 @@ Candidate rows are deliberately marked below and should not be treated as fully 
 - **[EC-Bench]** EC-Bench: Enumeration and Counting Benchmark for Ultra-Long Videos. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2603.29943)]
 - **[IDTCount]** IDTCount: Counting Every Instance in Open Vocabulary Video Counting. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2611.35164)] [[Code](https://github.com/Joan947/IDTCount)]
 - **[KBTrack]** KBTrack: cloud-enabled temporal identity inference for accurate counting in ornamental plant inventory management. (**Computers and Electronics in Agriculture 2026**) [[Paper](https://doi.org/10.1016/j.compag.2026.112307)]
+- **[LADS]** LADS: A low-SNR Sonar Video Counting Dataset with Weak Inverse-Sampled Labels. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2612.31672)] [[Code](https://github.com/suzanne-stathatos/LADS)]
 - **[CountVid]** Open-World Object Counting in Videos. (**AAAI 2026**) [[Paper](https://arxiv.org/abs/2506.15368)] [[Code](https://github.com/niki-amini-naieni/CountVid)]
 - **[PuTR-CouT]** PuTR-CouT: Counting-by-Tracking in Camera-Trap Image Sequences. (**arXiv 2026**) [[Paper](https://arxiv.org/abs/2609.05038)]
 - **[SVCBench]** SVCBench: A Streaming Video Counting Benchmark for Spatial-Temporal State Maintenance. (**ECCV 2026**) [[Paper](https://arxiv.org/abs/2603.12703)] [[Code](https://buaa-colalab.github.io/SVCBench/)]
@@ -835,7 +849,7 @@ This is the official static **CLOC-v1.1 corrected-test** snapshot. It must not b
 - [Object Counting Across Modalities: Taxonomies, Benchmarks, Applications, and Open Challenges](https://arxiv.org/abs/2608.23845) — Owusu and Sheshappanavar, 2026.
 - [Plant counting: origins, development, and future paths](https://doi.org/10.1016/j.plaphe.2026.100277) — Hao Lu; Wenjing Zhang; Meng Yang, 2026.
 - [Vision-Based Counting of Wheat and Rice for Precision Agriculture: Task Taxonomy, Crop-Specific Progress, and Cross-Crop Transfer](https://doi.org/10.3390/agronomy16232468) — Zhongchen Ma; Xinyang Zou; Qingzhen Zhu; Boban Miletić; Aichen Wang; Liyuan Zhang, 2026.
-- [Deep Learning in Crowd Counting: A Survey](https://doi.org/10.1049/cit2.12241) — Sindagi et al., 2024.
+- [Deep Learning in Crowd Counting: A Survey](https://doi.org/10.1049/cit2.12241) — Deng et al., 2024.
 - [Revisiting Crowd Counting: State-of-the-art, Trends, and Future Perspectives](https://arxiv.org/abs/2209.07271) — Khan et al., 2023.
 - [A Survey on Deep Learning-Based Single Image Crowd Counting: Network Design, Loss Function and Supervisory Signal](https://doi.org/10.1016/j.neucom.2022.08.037) — Fan et al., 2022.
 - [Survey on Deep Learning Based Crowd Counting](https://doi.org/10.7544/issn1000-1239.2021.20200699) — Journal of Computer Research and Development, 2021.
@@ -846,6 +860,8 @@ This is the official static **CLOC-v1.1 corrected-test** snapshot. It must not b
 - [Count Anything](https://mengqi-lei.github.io/count-anything-projectpage/) — Lei et al., 2026.
 - [CountField: Counting Occluded Objects via 3D Density Field](https://corentindumery.github.io/projects/countfield.html) — Dumery et al., 2026.
 - [CountVid: Open-World Object Counting in Videos](https://www.robots.ox.ac.uk/~vgg/research/countvid/) — Visual Geometry Group, University of Oxford, 2026.
+- [LADS: A low-SNR Sonar Video Counting Dataset with Weak Inverse-Sampled Labels](https://suzanne-stathatos.github.io/LADS/) — Stathatos et al., 2026.
+- [Low-shot counting](https://www.vicos.si/research/object-counting/few-shot-counting/) — ViCoS Lab, University of Ljubljana, 2026.
 - [SeaSwipe: Rapid, open-set taxa counting from imagery by specialising foundation detectors with agile modelling](https://www.fvarini.com/seaswipe) — Varini et al., 2026.
 - [CountGD: Multi-Modal Open-World Counting](https://www.robots.ox.ac.uk/~vgg/research/countgd/) — Visual Geometry Group, University of Oxford, 2024.
 - [CounTX: Open-world Text-specified Object Counting](https://www.robots.ox.ac.uk/~vgg/research/countx/) — Visual Geometry Group, University of Oxford, 2023.
